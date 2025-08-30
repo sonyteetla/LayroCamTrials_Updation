@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Simple Material Components theme -->
+    <style name="Theme.LaryoCam" parent="Theme.MaterialComponents.DayNight.NoActionBar" />
+</resources>
